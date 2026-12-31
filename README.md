@@ -21,3 +21,7 @@ cargo test --locked
 cargo build --release --locked
 .\target\release\bird_pet.exe
 ```
+
+## Giấy phép
+
+BirdPet được phát hành theo [giấy phép MIT](LICENSE).
