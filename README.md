@@ -2,6 +2,10 @@
 
 BirdPet là ứng dụng thú cưng trên màn hình Windows, viết bằng Rust và Win32. Các nhân vật có thể đi dọc viền màn hình hoặc di chuyển tự do giữa các cửa sổ.
 
+[![Cá bơi dọc viền màn hình trong kịch bản Đại dương của BirdPet](media/birdpet-ocean.gif)](media/birdpet-ocean.mp4)
+
+[▶ Xem video Đại dương trên desktop (MP4, 6 giây)](media/birdpet-ocean.mp4) · [Tải BirdPet cho Windows](https://github.com/nguyentanquocbao/BirdPet/releases/latest)
+
 ## Sử dụng
 
 Chạy `bird_pet.exe`, sau đó nhấp chuột phải vào biểu tượng BirdPet ở khay hệ thống.
